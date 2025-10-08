@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 100 100">
+  <!-- rounded chat bubble -->
+  <rect x="10" y="14" width="80" height="60" rx="12" ry="12" fill="#000"></rect>
+  <!-- tail (triangle) -->
+  <path d="M30 74 L22 88 L38 74 Z" fill="#000"></path>
+  <!-- three message dots (white) -->
+  <circle cx="36" cy="42" r="4" fill="#fff"></circle>
+  <circle cx="50" cy="42" r="4" fill="#fff"></circle>
+  <circle cx="64" cy="42" r="4" fill="#fff"></circle>
+</svg>
