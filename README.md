@@ -1,16 +1,13 @@
 # messenger
 
-A new Flutter project.
+A simple, real-time chat application built with **Flutter** and **Firebase** — demonstrating authentication, messaging, and data persistence using the **BLoC architecture** and clean coding practices.
 
-## Getting Started
+Overview
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Messenger is a minimal and modern chat app that showcases:
+- Firebase **Authentication** (login & signup)
+- **Cloud Firestore** for real-time message syncing
+- **Bloc architecture pattern** for state management
+- **Material 3** theming with a clean, minimal UI
+- Proper **error and network exception handling**
+- Fully structured and maintainable **clean codebase**
